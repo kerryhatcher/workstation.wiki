@@ -17,7 +17,7 @@ sudo apt install ansible
 
 General Software  
 ```
-sudo apt install -y hw-probe neofetch wget vim git mesa-utils software-properties-common
+sudo apt install -y hw-probe neofetch wget vim git mesa-utils software-properties-common ppa-purge
 ```
 
 Update PCI DB
